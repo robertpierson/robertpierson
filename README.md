@@ -1,72 +1,51 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fraunces&weight=600&size=34&duration=3200&pause=900&color=1A6B42&center=true&vCenter=true&width=780&height=58&lines=Robert+Pierson;Ship+it%2C+then+make+it+readable.;Green+ink+on+cream+stock." alt="Robert Pierson" />
-
-<p>
-  <a href="https://robertpierson.github.io"><img src="https://img.shields.io/badge/site-robertpierson.github.io-1A6B42?style=flat-square&labelColor=0F2419" alt="site" /></a>
-  <a href="https://github.com/robertpierson?tab=repositories"><img src="https://img.shields.io/badge/repositories-1A6B42?style=flat-square&labelColor=0F2419&logo=github&logoColor=F7F4ED" alt="repositories" /></a>
-  <a href="mailto:robertpierson196@gmail.com"><img src="https://img.shields.io/badge/email-1A6B42?style=flat-square&labelColor=0F2419&logo=gmail&logoColor=F7F4ED" alt="email" /></a>
-  <a href="../../actions/workflows/snake.yml"><img src="https://img.shields.io/github/actions/workflow/status/robertpierson/robertpierson/snake.yml?style=flat-square&color=1A6B42&labelColor=0F2419&label=snake" alt="snake build" /></a>
-</p>
-
-</div>
-
----
-
-### About
-
-High-school builder from Katy, TX. I ship small, self-contained things and keep the
-build step out of it wherever a single HTML file will do.
-
-- Building **ReEnvision** — an AI-literacy PWA for underserved students: 4 courses, 32 units, 96 lessons.
-- Running the **Tompkins Engineering Design Club** site.
-- Officer, **Geography Club** at Obra D. Tompkins High School.
-- Side quests: neuroevolution demos, a lifting tracker, a resume-rewrite service, an AI gateway.
-- Bias: static over stateful, native platform features over dependencies, readable over clever.
-
-### Contribution graph, eaten
-
-<div align="center">
-
+<a href="https://robertpierson.github.io">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/robertpierson/robertpierson/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/robertpierson/robertpierson/output/snake.svg" />
-  <img alt="a snake eating my contribution graph" src="https://raw.githubusercontent.com/robertpierson/robertpierson/output/snake.svg" />
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/robertpierson/robertpierson/output/plasma-light-still.webp" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/robertpierson/robertpierson/output/plasma-dark-still.webp" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/robertpierson/robertpierson/output/plasma-light.webp" />
+  <img alt="Robert Pierson. A glowing blue plasma ring drawn from the last year of GitHub contributions." src="https://raw.githubusercontent.com/robertpierson/robertpierson/output/plasma-dark.webp" width="100%" />
 </picture>
+</a>
 
-<sub>Redrawn every 12 hours by <a href="./.github/workflows/snake.yml">.github/workflows/snake.yml</a>.</sub>
+<sub>Every loop in the ring is one day of my last year on GitHub. More commits, more heat. <a href="./docs/how-it-works.md">How it works</a></sub>
+
+<br />
+
+  <a href="https://robertpierson.github.io"><img src="https://img.shields.io/badge/Website-4F7F9E?style=for-the-badge" alt="Website" /></a>
+  <a href="https://www.linkedin.com/in/robert-pierson-286515358"><img src="https://img.shields.io/badge/LinkedIn-4F7F9E?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://devpost.com/robertpierson196"><img src="https://img.shields.io/badge/Devpost-4F7F9E?style=for-the-badge" alt="Devpost" /></a>
 
 </div>
+
+### I build software and work on the business around it
+
+Founder of **ReEnvision**. CTO at **VYTL**, a virtual enterprise company. Developer of **MoonlightC**.
+At Obra D. Tompkins High School I'm vice president of the **AI & Machine Learning Club** and an officer in the **Geography Club**.
 
 ### Worked on
 
-| Project | What it is | Built with |
-| --- | --- | --- |
-| [**AICLubDemo**](https://github.com/robertpierson/AICLubDemo) | 60 neural networks teach themselves a game, learning curve drawn live. One HTML file, no install. | HTML, JS |
-| [**tompkins-engineering-club**](https://github.com/robertpierson/tompkins-engineering-club) | Official site for the Tompkins Engineering Design Club. | TypeScript, CSS |
-| [**robertpierson.github.io**](https://github.com/robertpierson/robertpierson.github.io) | Personal site. Static, no build step. Two-colour press: green ink on cream stock. | HTML, CSS, JS |
-| [**jim**](https://github.com/robertpierson/jim) | Lifts, body metrics, and a friend-group leaderboard. | TypeScript, Postgres |
-| [**reenvision-app-curriculum-pages**](https://github.com/robertpierson/reenvision-app-curriculum-pages) | 96 curriculum lessons as self-contained HTML pages. | HTML |
-| [**click-speed-test**](https://github.com/robertpierson/click-speed-test) | Clicks per second, one page, nothing else. | HTML |
+| Project | What it is |
+| --- | --- |
+| [**MoonlightC**](https://github.com/robertpierson/moonlightc) | Every AI in one window. Free, open source, bring your own keys. Web, desktop, Chrome extension and phone remote. |
+| [**Wafyr**](https://robertpierson.github.io/#wafyr) | A shield design that keeps a quantum chip quiet. Blocks 3.7 to 7.7 GHz in simulation. |
+| [**WarpStudy**](https://warpstudy.netlify.app/) | Your notes become a spaceship race, and a black hole eats what you forget. |
+| [**ReEnvision**](https://www.re-envision.org/) | Student-run nonprofit teaching AI to underserved communities. 4 courses, 32 units, [96 open lessons](https://robertpierson.github.io/reenvision-app-curriculum-pages/courses.html). |
+| [**Daily Digs**](https://github.com/robertpierson/daily-digs) | Daily word game where rare answers make your groundhog dig deeper. |
+| [**Learning to play**](https://github.com/robertpierson/AICLubDemo) | Sixty neural networks teach themselves a game, live. [Race them](https://robertpierson.github.io). |
 
 ### Stack
 
 <p>
-  <img src="https://img.shields.io/badge/TypeScript-0F2419?style=flat-square&logo=typescript&logoColor=6BD79C" />
-  <img src="https://img.shields.io/badge/JavaScript-0F2419?style=flat-square&logo=javascript&logoColor=6BD79C" />
-  <img src="https://img.shields.io/badge/HTML5-0F2419?style=flat-square&logo=html5&logoColor=6BD79C" />
-  <img src="https://img.shields.io/badge/CSS-0F2419?style=flat-square&logo=css&logoColor=6BD79C" />
-  <img src="https://img.shields.io/badge/React-0F2419?style=flat-square&logo=react&logoColor=6BD79C" />
-  <img src="https://img.shields.io/badge/PostgreSQL-0F2419?style=flat-square&logo=postgresql&logoColor=6BD79C" />
-  <img src="https://img.shields.io/badge/Supabase-0F2419?style=flat-square&logo=supabase&logoColor=6BD79C" />
-  <img src="https://img.shields.io/badge/Cloudflare%20Workers-0F2419?style=flat-square&logo=cloudflare&logoColor=6BD79C" />
-  <img src="https://img.shields.io/badge/Vercel-0F2419?style=flat-square&logo=vercel&logoColor=6BD79C" />
-  <img src="https://img.shields.io/badge/PWA-0F2419?style=flat-square&logo=pwa&logoColor=6BD79C" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-0F2419?style=flat-square&logo=githubactions&logoColor=6BD79C" />
+  <img src="https://img.shields.io/badge/TypeScript-14232F?style=flat-square&logo=typescript&logoColor=9CCBE8" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-14232F?style=flat-square&logo=javascript&logoColor=9CCBE8" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Python-14232F?style=flat-square&logo=python&logoColor=9CCBE8" alt="Python" />
+  <img src="https://img.shields.io/badge/React-14232F?style=flat-square&logo=react&logoColor=9CCBE8" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-14232F?style=flat-square&logo=nextdotjs&logoColor=9CCBE8" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Electron-14232F?style=flat-square&logo=electron&logoColor=9CCBE8" alt="Electron" />
+  <img src="https://img.shields.io/badge/Tailwind-14232F?style=flat-square&logo=tailwindcss&logoColor=9CCBE8" alt="Tailwind" />
+  <img src="https://img.shields.io/badge/Supabase-14232F?style=flat-square&logo=supabase&logoColor=9CCBE8" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Postgres-14232F?style=flat-square&logo=postgresql&logoColor=9CCBE8" alt="Postgres" />
+  <img src="https://img.shields.io/badge/Vercel-14232F?style=flat-square&logo=vercel&logoColor=9CCBE8" alt="Vercel" />
 </p>
-
----
-
-<div align="center">
-<sub>The snake is not a metaphor — it just eats the squares.</sub>
-</div>
