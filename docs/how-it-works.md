@@ -1,52 +1,33 @@
-# How this profile is built
+# How the plasma ring works
 
-`README.md` renders on <https://github.com/robertpierson>. Everything in it is either a
-static badge or an image generated on a schedule.
+[`scripts/plasma.py`](../scripts/plasma.py) reads the last year of public contributions and
+renders it as a torus of light. [`plasma.yml`](../.github/workflows/plasma.yml) runs it every
+12 hours and publishes the images to the `output` branch, which the README embeds.
 
-## The snake
+## Reading it
 
-[`.github/workflows/snake.yml`](../.github/workflows/snake.yml) runs every 12 hours, on
-every push to `main`, and on manual dispatch.
+- Each day is one loop around the tube.
+- More contributions make a loop wider and hotter, on a log scale so one huge day does not
+  flatten the rest.
+- Time starts at the back right, runs around the back and the left side, and ends at today on
+  the right. The thin stretch is days with no contributions.
+- The threads winding along the tube are decoration, sized by the days around them.
 
-1. `Platane/snk@v3` reads the public contribution graph for `robertpierson` and animates a
-   snake eating each square.
-2. It writes three files into `dist/`: `snake.svg` (light), `snake-dark.svg` (dark), `snake.gif`.
-3. A three-line `git push -f` publishes `dist/` to the orphan `output` branch — no third-party action.
-4. The README embeds them from `raw.githubusercontent.com/.../output/snake.svg` inside a
-   `<picture>` so the dark variant swaps in automatically.
+## Files on `output`
 
-`output` is generated. Never edit it by hand — the next run overwrites it.
+| File | Shown when |
+| --- | --- |
+| `plasma-dark.webp` | dark theme |
+| `plasma-light.webp` | light theme, on a rounded navy panel |
+| `plasma-*-still.webp` | the viewer has reduced motion turned on |
 
-## Changing the colours
+`output` is overwritten on every run, so don't edit it by hand.
 
-Palette comes from [robertpierson.github.io](https://github.com/robertpierson/robertpierson.github.io):
+## Changing the look
 
-| Token | Hex | Used for |
-| --- | --- | --- |
-| stock | `#F7F4ED` | cream background, empty squares |
-| ink | `#0F2419` | body text |
-| green | `#1A6B42` | snake, titles, borders |
-| green-lift | `#23935B` | icons, accents |
-| forest | `#0B1F15` | dark-mode background |
-| green-dark | `#6BD79C` | dark-mode snake |
-
-Hexes appear in two places: the `outputs:` block of the workflow (URL-encoded, `%23` for `#`)
-and the query strings on the stats cards in `README.md`. Change both.
-
-## Images in the README
-
-Only two, both transparent so nothing draws a white panel over the page:
-
-- `raw.githubusercontent.com/.../output/snake.svg` — generated here, in this repo
-- `readme-typing-svg.demolab.com` — the animated title, green on transparent
-
-Everything else is a shields.io badge in `#0F2419` / `#1A6B42`. The third-party stat,
-streak, activity-graph and trophy renderers were removed: they were serving 503s and
-painted their own background panels, which broke the palette.
-
-## Re-running by hand
+The constants at the top of the script set size, frame count and colour. `HEAT` is the colour:
+how fast red, green and blue each saturate. To try one frame quickly:
 
 ```bash
-gh workflow run snake.yml --repo robertpierson/robertpierson
-gh run watch --repo robertpierson/robertpierson
+GITHUB_TOKEN=$(gh auth token) PLASMA_STILL=30 python scripts/plasma.py robertpierson dist
 ```

@@ -1,7 +1,7 @@
 """Render the last year of GitHub contributions as a plasma torus.
 
 Every day is one loop around the tube. More contributions make the loop wider
-and hotter. Time runs clockwise from the back of the ring to today, front right.
+and hotter. Time runs around the back and the left side to today, on the right.
 
     GITHUB_TOKEN=... python scripts/plasma.py robertpierson dist
     python scripts/plasma.py --data calendar.json dist
